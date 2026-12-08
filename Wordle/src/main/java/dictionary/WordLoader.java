@@ -51,10 +51,12 @@ public final class WordLoader {
     private void flushWord(StringBuilder buffer, List<Word> result) {
         if (!buffer.isEmpty()) {
             String token = buffer.toString();
-            try {
-                result.add(new Word(token));
-            } catch (IllegalArgumentException ex) {
-                System.err.println("Skipping invalid word: \"" + token + "\" (" + ex.getMessage() + ")");
+            if (!token.equals("Group")) { // ignore the phrase "Group with today's solution" that appears in the wordlebot file
+                try {
+                    result.add(new Word(token));
+                } catch (IllegalArgumentException ex) {
+                    System.err.println("Skipping invalid word: \"" + token + "\" (" + ex.getMessage() + ")");
+                }
             }
         }
         buffer.setLength(0);
