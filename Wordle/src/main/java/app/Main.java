@@ -36,10 +36,11 @@ public class Main {
 //        Solver solver = new Solver(repo, hard, Solver.Mode.ALL);
         Solver solver = new Solver(repo, hard, Solver.Mode.SMART);
 
-        solver.applyFeedback(new Word("SANER"), Feedback.of(gray, green, gray, gray, gray));
+        solver.applyFeedback(new Word("SANER"), Feedback.of(gray, gray, gray, gray, yellow));
         DictionaryBuilder.predictWordlebot(solver.remainingCandidates());
 
-        solver.applyFeedback(new Word("MALTY"), Feedback.of(gray, green, yellow, gray, yellow));
+        solver.applyFeedback(new Word("CROUP"), Feedback.of(gray, green, green, gray, gray));
+        solver.applyFeedback(new Word("DROIT"), Feedback.of(gray, green, green, gray, gray));
 //        solver.applyFeedback(new Word("AFORE"), Feedback.of(green, green, gray, green, green));
 //        solver.applyFeedback(new Word("KOOKY"), Feedback.of(gray, green, green, gray, green));
 //        solver.applyFeedback(new Word("PHOBE"), Feedback.of(gray, gray, green, gray, gray));
