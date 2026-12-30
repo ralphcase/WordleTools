@@ -39,8 +39,8 @@ public class Main {
         solver.applyFeedback(new Word("SANER"), Feedback.of(gray, gray, gray, gray, gray));
         DictionaryBuilder.predictWordlebot(solver.remainingCandidates());
 
-        solver.applyFeedback(new Word("DOILY"), Feedback.of(gray, gray, yellow, green, green));
-        solver.applyFeedback(new Word("WILLY"), Feedback.of(gray, yellow, gray, green, green));
+        solver.applyFeedback(new Word("DOILY"), Feedback.of(yellow, gray, yellow, gray, gray));
+//        solver.applyFeedback(new Word("WILLY"), Feedback.of(gray, yellow, gray, green, green));
 //        solver.applyFeedback(new Word("PHOBE"), Feedback.of(gray, gray, green, gray, gray));
 //        solver.applyFeedback(new Word("SPIKY"), Feedback.of(green, green, green, gray, green));
 
